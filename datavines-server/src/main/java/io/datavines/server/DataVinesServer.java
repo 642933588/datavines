@@ -45,7 +45,7 @@ import org.springframework.core.env.Environment;
 
 import javax.annotation.PostConstruct;
 
-@SpringBootApplication(scanBasePackages = {"io.datavines"},
+@SpringBootApplication(scanBasePackages = {"io.datavines","com.ruoyi"},
         exclude = {MongoAutoConfiguration.class, MongoDataAutoConfiguration.class})
 public class DataVinesServer {
 
