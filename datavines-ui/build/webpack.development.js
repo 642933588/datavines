@@ -7,7 +7,7 @@ const { resolve, host } = require('./utils');
 
 const TARGET_MAP = {
     test: '',
-    prod: 'http://127.0.0.1:5600/',
+    prod: 'http://ruoyi-cloud.tansun.com/',
 };
 let proxy = [];
 try {

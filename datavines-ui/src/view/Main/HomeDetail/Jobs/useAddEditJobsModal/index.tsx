@@ -15,6 +15,7 @@ import Schedule from '../components/Schedule';
 import PageContainer from './PageContainer';
 import { SelectSLAsComponent } from '../useSelectSLAsModal';
 import { useJobExecutionConfigPreview } from '../useJobExecutionConfigPreview';
+import cookies from "js-cookie";
 const { TabPane } = Tabs;
 
 type InnerProps = {
@@ -47,7 +48,7 @@ export const Inner = ({
         baseURL: '/api/v1',
         workspaceId,
         headers: {
-            Authorization: `Bearer ${loginInfo.token}`,
+            Authorization: `Bearer ${cookies.get('Authorization')}`,
         },
     }), [workspaceId]);
 

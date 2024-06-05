@@ -5,6 +5,7 @@ import { useIntl } from 'react-intl';
 import { useSelector } from '@/store';
 import { usePersistFn, useWatch } from '@/common';
 import { useAddEditJobsModal } from '../Jobs/useAddEditJobsModal';
+import cookies from "js-cookie";
 
 const EditorData = () => {
     const intl = useIntl();
@@ -30,7 +31,7 @@ const EditorData = () => {
         monacoConfig: { paths: { vs: '/monaco-editor/min/vs' } },
         baseURL: '/api/v1',
         headers: {
-            Authorization: `Bearer ${loginInfo.token}`,
+            Authorization: `Bearer ${cookies.get('Authorization')}`,
         },
     }), [workspaceId]);
     const onShowModal = usePersistFn((data: any) => {

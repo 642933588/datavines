@@ -90,9 +90,9 @@ public class ResultMap extends HashMap<String, Object> {
 
         String token = request.getHeader(DataVinesConstants.TOKEN_HEADER_STRING);
 
-        if (!StringUtils.isEmpty(token)) {
-            this.put("token", this.tokenManager.refreshToken(token));
-        }
+//        if (!StringUtils.isEmpty(token)) {
+//            this.put("token", this.tokenManager.refreshToken(token));
+//        }
         this.put("data", EMPTY);
         return this;
     }

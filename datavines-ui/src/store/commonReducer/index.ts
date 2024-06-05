@@ -20,7 +20,7 @@ type TDispatch = Dispatch<Action<TAction['type']>>;
 
 const initialState: CommonReducer = {
     prefixCls: undefined,
-    locale: 'en_US',
+    locale: 'zh_CN',
     isDetailPage: window.location.href.indexOf('/main/detail') > -1,
 };
 

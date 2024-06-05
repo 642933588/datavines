@@ -43,8 +43,8 @@ export const ProviderInner = () => {
     const { setLocale } = useCommonActions();
     const [loading, setLoading] = useState(true);
     useMount(() => {
-        const language = shareData.storageGet(DV_LANGUAGE) || (navigator.language.indexOf('zh') ? 'zh_CN' : 'en_US');
-        setLocale(language);
+        // const language = shareData.storageGet(DV_LANGUAGE) || (navigator.language.indexOf('zh') ? 'zh_CN' : 'en_US');
+        setLocale('zh_CN');
         setLoading(false);
     });
     if (loading) {

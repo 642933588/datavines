@@ -29,5 +29,5 @@ export const getDefaultWorkspaceId = () => {
         const workspaceId = shareData.sessionGet(`${DV_WORKSPACE_ID}_${loginInfo.id}`);
         return workspaceId;
     }
-    return undefined;
+    return 1;
 };

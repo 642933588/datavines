@@ -1,13 +1,13 @@
 
 
 const targetMap = {
-    prod: 'http://127.0.0.1:5600/',
+    prod: 'http://ruoyi-cloud.tansun.com/',
 }
 
 const getProxy = (target, host) => {
     return [
         {
-            context: ['/api'],
+            context: ['/prod-api'],
             target,
             changeOrigin: true,
             cookieDomainRewrite: host,
