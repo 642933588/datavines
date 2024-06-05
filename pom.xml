@@ -32,7 +32,7 @@
         <module>datavines-engine</module>
         <module>datavines-cli</module>
         <module>datavines-connector</module>
-        <module>datavines-ui</module>
+<!--        <module>datavines-ui</module>-->
         <module>datavines-client</module>
         <module>datavines-metric</module>
         <module>datavines-notification</module>
