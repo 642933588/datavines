@@ -43,7 +43,7 @@ const MenuLayout: React.FC<TMainProps> = ({ children, menus, visible = true }) =
                 {/*        menus={menus}*/}
                 {/*    />*/}
                 {/*</Sider>*/}
-                <Layout>
+                <Layout style={{ marginLeft: 10, transition: 'margin-left 0.2s' }}>
                     <Content>
                         {children}
                     </Content>
