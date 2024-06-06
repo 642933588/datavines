@@ -34,8 +34,8 @@ import javax.servlet.http.HttpServletRequest;
 
 @Aspect
 @Slf4j
-//@Component
-//@Order(Integer.MAX_VALUE)
+@Component
+@Order(Integer.MAX_VALUE)
 public class RefreshTokenAop {
 
     @Resource

@@ -64,7 +64,7 @@ public class ResultMap extends HashMap<String, Object> {
         this.code = Status.SUCCESS.getCode();
         this.put("code", this.code);
         this.put("msg", "Success");
-        this.put("token", this.tokenManager.refreshToken(token));
+//        this.put("token", this.tokenManager.refreshToken(token));
         this.put("data", EMPTY);
         return this;
     }
