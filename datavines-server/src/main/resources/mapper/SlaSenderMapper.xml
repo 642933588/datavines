@@ -39,12 +39,10 @@
             dss.name,
             dss.config as config,
             dss.type,
-            du.username AS update_by,
+            dss.update_by AS update_id,
             dss.update_time
         FROM
             ( <include refid="workspaceData"/>)dss
-        left JOIN dv_user du
-            ON du.id = dss.update_by
         <if test="searchVal != null">
             WHERE LOWER(dss.name) LIKE CONCAT(CONCAT('%', LOWER(#{searchVal})), '%')
         </if>

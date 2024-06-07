@@ -53,7 +53,7 @@
         <commons.version>1.0.0</commons.version>
         <slf4j.api.version>1.7.5</slf4j.api.version>
         <slf4j.log4j12.version>1.7.5</slf4j.log4j12.version>
-        <jackson.version>2.12.5</jackson.version>
+        <jackson.version>2.13.4</jackson.version>
         <oshi.core.version>5.8.7</oshi.core.version>
         <commons.collections4.version>4.1</commons.collections4.version>
         <guava.version>20.0</guava.version>
@@ -88,7 +88,7 @@
         <jcommander.version>1.81</jcommander.version>
         <commons-validator.version>1.6</commons-validator.version>
         <javax-inject.version>1</javax-inject.version>
-        <spring.boot.version>2.6.1</spring.boot.version>
+        <spring.boot.version>2.7.18</spring.boot.version>
         <mybatis-plus.version>3.5.0</mybatis-plus.version>
         <swagger.version>3.0.0</swagger.version>
         <lombok.version>1.18.22</lombok.version>
@@ -106,7 +106,7 @@
         <sqlserver.version>6.1.0.jre8</sqlserver.version>
         <dameng.version>8.1.2.141</dameng.version>
         <hikari.version>4.0.3</hikari.version>
-        <spring.version>5.3.12</spring.version>
+        <spring.version>5.3.31</spring.version>
         <kerberos.version>1.0.1.RELEASE</kerberos.version>
         <jodd.version>3.5.2</jodd.version>
         <kaptcha.version>2.3.2</kaptcha.version>
@@ -187,6 +187,11 @@
             <dependency>
                 <groupId>com.ruoyi</groupId>
                 <artifactId>ruoyi-common-log</artifactId>
+                <version>${ruoyi.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.ruoyi</groupId>
+                <artifactId>ruoyi-common-translation</artifactId>
                 <version>${ruoyi.version}</version>
             </dependency>
 

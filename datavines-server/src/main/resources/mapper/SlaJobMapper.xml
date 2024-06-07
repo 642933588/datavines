@@ -37,11 +37,9 @@
                dj.schema_name AS database_name,
                dj.table_name AS table_name,
                dj.column_name AS column_name,
-               du.username AS update_by,
+               dsj.update_by AS update_id,
                dsj.update_time
         FROM (<include refid="basic_sql"/>) dsj
-                JOIN dv_user du
-                     ON du.id = dsj.update_by
                 JOIN dv_job dj
                      ON dsj.job_id = dj.id
     </select>
@@ -54,11 +52,9 @@
                dj.schema_name AS database_name,
                dj.table_name AS table_name,
                dj.column_name AS column_name,
-               du.username AS update_by,
+               dsj.update_by AS update_id,
                dsj.update_time
         FROM (<include refid="basic_sql"/>) dsj
-                JOIN dv_user du
-                    ON du.id = dsj.update_by
                 JOIN dv_job dj
                     ON dsj.job_id = dj.id
         <where>

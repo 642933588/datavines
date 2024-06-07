@@ -16,6 +16,7 @@
  */
 package io.datavines.server;
 
+import com.ruoyi.common.security.annotation.EnableRyFeignClients;
 import com.zaxxer.hikari.HikariDataSource;
 import io.datavines.common.datasource.jdbc.JdbcDataSourceManager;
 import io.datavines.common.utils.CommonPropertyUtils;
@@ -23,15 +24,15 @@ import io.datavines.common.utils.Stopper;
 import io.datavines.common.utils.ThreadUtils;
 import io.datavines.core.constant.DataVinesConstants;
 import io.datavines.registry.api.Registry;
-import io.datavines.server.scheduler.CommonTaskManager;
-import io.datavines.server.scheduler.CommonTaskScheduler;
-import io.datavines.server.scheduler.CommonTaskFailover;
-import io.datavines.server.dqc.coordinator.cache.JobExecutionResponseProcessor;
-import io.datavines.server.registry.Register;
 import io.datavines.server.dqc.coordinator.cache.JobExecuteManager;
+import io.datavines.server.dqc.coordinator.cache.JobExecutionResponseProcessor;
 import io.datavines.server.dqc.coordinator.failover.JobExecutionFailover;
 import io.datavines.server.dqc.coordinator.runner.JobScheduler;
+import io.datavines.server.registry.Register;
 import io.datavines.server.registry.RegistryHolder;
+import io.datavines.server.scheduler.CommonTaskFailover;
+import io.datavines.server.scheduler.CommonTaskManager;
+import io.datavines.server.scheduler.CommonTaskScheduler;
 import io.datavines.server.utils.SpringApplicationContext;
 import io.datavines.spi.PluginLoader;
 import org.slf4j.Logger;
@@ -45,6 +46,7 @@ import org.springframework.core.env.Environment;
 
 import javax.annotation.PostConstruct;
 
+@EnableRyFeignClients
 @SpringBootApplication(scanBasePackages = {"io.datavines","com.ruoyi"},
         exclude = {MongoAutoConfiguration.class, MongoDataAutoConfiguration.class})
 public class DataVinesServer {

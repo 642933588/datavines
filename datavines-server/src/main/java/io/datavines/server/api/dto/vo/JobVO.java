@@ -17,6 +17,8 @@
 package io.datavines.server.api.dto.vo;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
+import com.ruoyi.common.translation.annotation.Translation;
+import com.ruoyi.common.translation.constant.TransConstant;
 import io.datavines.common.enums.JobType;
 import lombok.Data;
 
@@ -41,7 +43,10 @@ public class JobVO implements Serializable {
 
     private JobType type;
 
+    @Translation(type = TransConstant.USER_ID_TO_NAME, mapper = "createBy")
     private String updater;
+
+    private Long createBy;
 
     private List<SlaVO> slaList;
 

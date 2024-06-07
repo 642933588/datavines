@@ -35,7 +35,7 @@
             dsn.config as config,
             dss.name AS sender_name,
             dss.type as type,
-            du.username as update_by,
+            dsn.update_by AS update_id,
             dsn.update_time
         FROM
             (<include refid="workspaceData"/>) dsn
@@ -43,8 +43,6 @@
             ON dsn.sender_id = dss.id
         left JOIN dv_sla ds
             ON ds.id = dsn.sla_id
-        left join dv_user du
-            on dsn.update_by = du.id
         <if test="searchVal != null">
             WHERE LOWER(dss.name) LIKE CONCAT(CONCAT('%', LOWER(#{searchVal})), '%')
         </if>

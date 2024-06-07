@@ -36,17 +36,14 @@
             sla.id,
             sla.name,
             sla.description,
+            sla.update_by,
             sj.jobs,
-            du.username AS updater,
             sla.update_time
         FROM
           (SELECT * FROM dv_sla WHERE workspace_id = ${workspaceId}) sla
         LEFT JOIN
             ( <include refid="slaJob"/> )sj
             ON sla.id = sj.sla_id
-        LEFT JOIN
-            dv_user du
-        ON sla.update_by = du.id
         <if test="searchVal != null">
             WHERE LOWER(sla.name) LIKE CONCAT(CONCAT('%', LOWER(#{searchVal})), '%')
         </if>

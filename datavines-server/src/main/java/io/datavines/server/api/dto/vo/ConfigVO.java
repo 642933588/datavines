@@ -17,6 +17,9 @@
 package io.datavines.server.api.dto.vo;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
+import com.ruoyi.common.translation.annotation.Translation;
+import com.ruoyi.common.translation.constant.TransConstant;
+import jdk.nashorn.internal.ir.annotations.Ignore;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
@@ -39,7 +42,11 @@ public class ConfigVO {
 
     private Boolean isDefault;
 
+    @Translation(type = TransConstant.USER_ID_TO_NAME, mapper = "updateId")
     private String updater;
+
+    @Ignore
+    private Long updateId;
 
     @JsonFormat(pattern="yyyy-MM-dd HH:mm:ss",timezone = "GMT+8")
     private LocalDateTime updateTime;

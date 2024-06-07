@@ -59,7 +59,7 @@ public class SlaSenderServiceImpl extends ServiceImpl<SlaSenderMapper, SlaSender
         wrapper.eq(SlaSender::getType, type);
         List<SlaSender> list = list(wrapper);
         List<SlaSenderVO> result = list.stream()
-                .map(x -> new SlaSenderVO(x.getId(), x.getWorkspaceId(), x.getConfig(), x.getType(), x.getName(), null, x.getUpdateTime()))
+                .map(x -> new SlaSenderVO(x.getId(), x.getWorkspaceId(), x.getConfig(), x.getType(), x.getName(), null,null, x.getUpdateTime()))
                 .collect(Collectors.toList());
         return result;
     }

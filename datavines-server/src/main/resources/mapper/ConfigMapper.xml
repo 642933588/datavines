@@ -25,13 +25,10 @@
             config.id,
             config.var_key,
             config.var_value,
-            du.username AS updater,
+            config.update_by AS updateId,
             config.update_time
         FROM
           (SELECT * FROM dv_config WHERE workspace_id = ${workspaceId} or workspace_id =-1 order by update_time desc) config
-        LEFT JOIN
-            dv_user du
-        ON config.update_by = du.id
         <if test="searchVal != null">
             WHERE LOWER(config.var_key) LIKE CONCAT(CONCAT('%', LOWER(#{searchVal})), '%')
         </if>
