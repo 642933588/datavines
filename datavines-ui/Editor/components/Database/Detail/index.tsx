@@ -38,7 +38,7 @@ const Index = (props: any, ref:any) => {
             jobId: id,
         });
         setOption({
-            color: ['#ffd56a'],
+            color: ['#1890ff'],
             tooltip: {},
             xAxis: {
                 type: 'category',

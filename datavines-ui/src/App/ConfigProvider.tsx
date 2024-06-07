@@ -13,7 +13,7 @@ const ConfigProviderWrap:React.FC<{children:React.ReactNode}> = ({ children }) =
         return enUS;
     };
     return (
-        <ConfigProvider theme={{ token: { colorPrimary: '#FFD56A', borderRadius: 10 } }} locale={getLocale()} prefixCls={prefixCls}>
+        <ConfigProvider theme={{ token: { colorPrimary: '#1890ff', borderRadius: 10 } }} locale={getLocale()} prefixCls={prefixCls}>
             {children}
         </ConfigProvider>
     );

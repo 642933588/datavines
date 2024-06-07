@@ -45,7 +45,7 @@ export const Inner = ({
     const [jsonData, setJsonData] = useState('');
     const [slaId, setSlaId] = useState((data?.record?.slaList || [])[0]?.id);
     const editorParams = useMemo(() => ({
-        baseURL: '/api/v1',
+        baseURL: '/prod-api/datavines/api/v1',
         workspaceId,
         headers: {
             Authorization: `Bearer ${cookies.get('Authorization')}`,

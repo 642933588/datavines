@@ -41,7 +41,7 @@ const Main = () => {
     ));
 
     return (
-        <MenuLayout visible={!isDetailPage} menus={menus}>
+        <MenuLayout visible={false} menus={menus}>
             <Suspense fallback={(
                 <Spin style={{
                     width: '100vw', height: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center',

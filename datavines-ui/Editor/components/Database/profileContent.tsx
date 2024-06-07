@@ -17,7 +17,7 @@ const Index = ({ uuid, type }:{uuid:string;type:string}) => {
                         text: 'Top 10',
                         left: 'center',
                     },
-                    color: ['#ffd56a', '#ff4d4f'],
+                    color: ['#1890ff', '#ff4d4f'],
                     grid: {
                         top: 30,
                         right: 0,

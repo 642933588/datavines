@@ -34,7 +34,7 @@ const Index: React.FC<IndexProps> = ({
         <React.Fragment key={item.id}>
             <Col span={6}>
                 <div style={{
-                    background: '#FFF4D8',
+                    background: '#409eff42',
                     borderRadius: '8px',
                     padding: '20px',
                     marginBottom: '20px',

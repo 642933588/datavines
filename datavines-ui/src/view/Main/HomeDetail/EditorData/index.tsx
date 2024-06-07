@@ -29,7 +29,7 @@ const EditorData = () => {
     const editorParams = useMemo(() => ({
         workspaceId,
         monacoConfig: { paths: { vs: '/monaco-editor/min/vs' } },
-        baseURL: '/api/v1',
+        baseURL: '/prod-api/datavines/api/v1',
         headers: {
             Authorization: `Bearer ${cookies.get('Authorization')}`,
         },

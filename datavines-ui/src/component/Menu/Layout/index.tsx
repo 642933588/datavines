@@ -19,7 +19,14 @@ const MenuLayout: React.FC<TMainProps> = ({ children, menus, visible = true }) =
         setCollapsed(bool);
     };
     if (!visible) {
-        return <>{children}</>;
+        // return <>{children}</>;
+        return  (
+                <Layout style={{ marginLeft: 10, transition: 'margin-left 0.2s' }}>
+                    <Content>
+                        {children}
+                    </Content>
+                </Layout>
+        );
     }
     return (
         <Layout>
@@ -27,22 +34,22 @@ const MenuLayout: React.FC<TMainProps> = ({ children, menus, visible = true }) =
                 <HeaderTop />
             </Header> */}
             <Layout>
-                {/*<Sider*/}
-                {/*    style={{*/}
-                {/*        height: '100vh', overflow: 'auto', backgroundColor: 'transparent',*/}
-                {/*    }}*/}
-                {/*    trigger={(*/}
-                {/*        <div style={{ position: 'absolute', right: 15, fontSize: 16 }}>*/}
-                {/*            {collapsed ? <MenuUnfoldOutlined /> : <MenuFoldOutlined />}*/}
-                {/*        </div>*/}
-                {/*    )}*/}
-                {/*    collapsed={collapsed}*/}
-                {/*    onCollapse={onCollapse}*/}
-                {/*>*/}
-                {/*    <AsideMenu*/}
-                {/*        menus={menus}*/}
-                {/*    />*/}
-                {/*</Sider>*/}
+                <Sider
+                    style={{
+                        height: '100vh', overflow: 'auto', backgroundColor: 'transparent',
+                    }}
+                    trigger={(
+                        <div style={{ position: 'absolute', right: 15, fontSize: 16 }}>
+                            {collapsed ? <MenuUnfoldOutlined /> : <MenuFoldOutlined />}
+                        </div>
+                    )}
+                    collapsed={collapsed}
+                    onCollapse={onCollapse}
+                >
+                    <AsideMenu
+                        menus={menus}
+                    />
+                </Sider>
                 <Layout style={{ marginLeft: 10, transition: 'margin-left 0.2s' }}>
                     <Content>
                         {children}

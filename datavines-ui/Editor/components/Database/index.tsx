@@ -403,7 +403,7 @@ const Index = ({ onShowModal, afterClose }:DIndexProps) => {
                 text: 'Table Records',
                 left: 'center',
             },
-            color: ['#ffd56a'],
+            color: ['#1890ff'],
             grid: {
                 left: 40,
                 top: 50,

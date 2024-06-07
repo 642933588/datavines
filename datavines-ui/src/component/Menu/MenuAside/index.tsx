@@ -187,7 +187,7 @@ const MenuAside: React.FC<TMenuAside> = ({ menus, history }) => {
             padding: '20px 0px',
         }}
         >
-            <Logo style={{ width: '40px', marginLeft: '8px', marginBottom: '10px' }} />
+            {/*<Logo style={{ width: '40px', marginLeft: '8px', marginBottom: '10px' }} />*/}
             <Menu
                 style={{
                     border: 'none',
@@ -197,38 +197,38 @@ const MenuAside: React.FC<TMenuAside> = ({ menus, history }) => {
                 onClick={clickMenuItem}
                 items={$munus}
             />
-            {
-                locale === 'zh_CN' ? (
-                    <Ch
-                        style={{
-                            position: 'absolute',
-                            bottom: '70px',
-                            marginLeft: '5px',
-                            cursor: 'pointer',
-                            width: '46px',
-                        }}
-                        onClick={swichFn}
-                    />
-                ) : (
-                    <Eh
-                        style={{
-                            position: 'absolute',
-                            bottom: '70px',
-                            marginLeft: '5px',
-                            cursor: 'pointer',
-                            width: '46px',
-                        }}
-                        onClick={swichFn}
-                    />
-                )
-            }
-            <Popover placement="rightBottom" content={content} trigger="click">
-                <span className="dv-user">
-                    AD
-                </span>
-            </Popover>
-            <RenderCreateSpace />
-            <RenderResetPassword />
+            {/*{*/}
+            {/*    locale === 'zh_CN' ? (*/}
+            {/*        <Ch*/}
+            {/*            style={{*/}
+            {/*                position: 'absolute',*/}
+            {/*                bottom: '70px',*/}
+            {/*                marginLeft: '5px',*/}
+            {/*                cursor: 'pointer',*/}
+            {/*                width: '46px',*/}
+            {/*            }}*/}
+            {/*            onClick={swichFn}*/}
+            {/*        />*/}
+            {/*    ) : (*/}
+            {/*        <Eh*/}
+            {/*            style={{*/}
+            {/*                position: 'absolute',*/}
+            {/*                bottom: '70px',*/}
+            {/*                marginLeft: '5px',*/}
+            {/*                cursor: 'pointer',*/}
+            {/*                width: '46px',*/}
+            {/*            }}*/}
+            {/*            onClick={swichFn}*/}
+            {/*        />*/}
+            {/*    )*/}
+            {/*}*/}
+            {/*<Popover placement="rightBottom" content={content} trigger="click">*/}
+            {/*    <span className="dv-user">*/}
+            {/*        AD*/}
+            {/*    </span>*/}
+            {/*</Popover>*/}
+            {/*<RenderCreateSpace />*/}
+            {/*<RenderResetPassword />*/}
         </div>
     );
 };

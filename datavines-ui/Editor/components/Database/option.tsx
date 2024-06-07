@@ -211,7 +211,7 @@ export const tableCol:Col[][] = [[{
             id={id}
             option={
                 {
-                    color: ['#ffd56a'],
+                    color: ['#1890ff'],
                     grid: {
                         top: 10,
                         right: 0,
@@ -340,7 +340,7 @@ export const colCol:Col[][] = [[{
             id={id}
             option={
                 {
-                    color: ['#ffd56a'],
+                    color: ['#1890ff'],
                     grid: {
                         top: 10,
                         right: 0,
