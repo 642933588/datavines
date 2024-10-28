@@ -16,7 +16,7 @@
  */
 package io.datavines.server;
 
-import com.ruoyi.common.security.annotation.EnableRyFeignClients;
+import com.jiron.common.security.annotation.EnableRyFeignClients;
 import com.zaxxer.hikari.HikariDataSource;
 import io.datavines.common.datasource.jdbc.JdbcDataSourceManager;
 import io.datavines.common.utils.CommonPropertyUtils;
@@ -47,7 +47,7 @@ import org.springframework.core.env.Environment;
 import javax.annotation.PostConstruct;
 
 @EnableRyFeignClients
-@SpringBootApplication(scanBasePackages = {"io.datavines","com.ruoyi"},
+@SpringBootApplication(scanBasePackages = {"io.datavines","com.jiron"},
         exclude = {MongoAutoConfiguration.class, MongoDataAutoConfiguration.class})
 public class DataVinesServer {
 

@@ -7,7 +7,7 @@ const { resolve, host } = require('./utils');
 
 const TARGET_MAP = {
     test: '',
-    prod: 'http://ruoyi-cloud.tansun.com/',
+    prod: 'http://jiron-cloud.tansun.com/',
 };
 let proxy = [];
 try {

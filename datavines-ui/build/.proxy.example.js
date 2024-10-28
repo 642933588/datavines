@@ -1,7 +1,7 @@
 
 
 const targetMap = {
-    prod: 'http://ruoyi-cloud.tansun.com/',
+    prod: 'http://jiron-cloud.tansun.com/',
 }
 
 const getProxy = (target, host) => {

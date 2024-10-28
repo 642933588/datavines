@@ -16,8 +16,8 @@
  */
 package io.datavines.server.api.inteceptor;
 
-import com.ruoyi.common.security.utils.SecurityUtils;
-import com.ruoyi.system.api.model.LoginUser;
+import com.jiron.common.security.utils.SecurityUtils;
+import com.jiron.system.api.model.LoginUser;
 import io.datavines.common.utils.StringUtils;
 import io.datavines.core.constant.DataVinesConstants;
 import io.datavines.server.api.annotation.AuthIgnore;

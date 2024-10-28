@@ -17,8 +17,8 @@
 package io.datavines.server.api.dto.vo;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
-import com.ruoyi.common.translation.annotation.Translation;
-import com.ruoyi.common.translation.constant.TransConstant;
+import com.jiron.common.translation.annotation.Translation;
+import com.jiron.common.translation.constant.TransConstant;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
